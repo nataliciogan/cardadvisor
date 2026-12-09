@@ -421,4 +421,235 @@
         {
           "brand": "Marriott",
           "multiplier": 2.0,
-          "note": "2x on direct bookings; up to 10x hotels
+          "note": "2x on direct bookings; up to 10x hotels/rental cars & 5x flights/vacation rentals via Capital One Travel."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 2.0,
+          "note": "2x on direct bookings; higher rates apply when booked through Capital One Travel."
+        }
+      ],
+      "highlightNote": "Unlimited 2x miles everywhere; up to 10x hotels/rental cars & 5x flights/vacation rentals via Capital One Travel."
+    },
+    {
+      "id": "capital-one-venture",
+      "name": "Capital One Venture Rewards",
+      "issuer": "Capital One",
+      "network": "Visa",
+      "pointsProgram": "Capital One Miles",
+      "centsPerPoint": 1.5,
+      "annualFee": 95,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 2x miles on every purchase; higher rates on select bookings via Capital One Travel."
+    },
+    {
+      "id": "capital-one-savor",
+      "name": "Capital One Savor",
+      "issuer": "Capital One",
+      "network": "Mastercard",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 1.0,
+        "Groceries": 3.0,
+        "Gas": 1.0,
+        "Flights": 1.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3% dining, grocery stores (excluding superstores like Walmart/Target), entertainment & streaming; 5% hotels/rental cars via Capital One Travel."
+    },
+    {
+      "id": "bofa-customized-cash",
+      "name": "Bank of America Customized Cash Rewards",
+      "issuer": "Bank of America",
+      "network": "Visa",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 1.0,
+        "Groceries": 2.0,
+        "Gas": 3.0,
+        "Flights": 1.0,
+        "Transit": 1.0,
+        "Online Shopping": 3.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3% in your choice category (Gas, Online Shopping, Dining, Travel, Drugstores, Home Improvement) up to $2,500/quarter combined (then 1%); 2% grocery/wholesale."
+    },
+    {
+      "id": "bofa-unlimited-cash",
+      "name": "Bank of America Unlimited Cash Rewards",
+      "issuer": "Bank of America",
+      "network": "Visa",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.5,
+      "categoryMultipliers": {
+        "Dining": 1.5,
+        "Hotel": 1.5,
+        "Groceries": 1.5,
+        "Gas": 1.5,
+        "Flights": 1.5,
+        "Transit": 1.5,
+        "Online Shopping": 1.5,
+        "Other": 1.5
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 1.5% cash back on all purchases with $0 annual fee."
+    },
+    {
+      "id": "wells-fargo-autograph",
+      "name": "Wells Fargo Autograph",
+      "issuer": "Wells Fargo",
+      "network": "Visa",
+      "pointsProgram": "Wells Fargo Rewards",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 3.0,
+        "Groceries": 1.0,
+        "Gas": 3.0,
+        "Flights": 3.0,
+        "Transit": 3.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 3x points on restaurants, travel/hotels, gas stations, transit, popular streaming & phone plans; $0 annual fee."
+    },
+    {
+      "id": "wells-fargo-active-cash",
+      "name": "Wells Fargo Active Cash",
+      "issuer": "Wells Fargo",
+      "network": "Visa",
+      "pointsProgram": "Cash Rewards",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 2% cash rewards on purchases with $0 annual fee."
+    },
+    {
+      "id": "bilt-mastercard",
+      "name": "Bilt Mastercard",
+      "issuer": "Wells Fargo / Bilt",
+      "network": "Mastercard",
+      "pointsProgram": "Bilt Rewards",
+      "centsPerPoint": 1.8,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 2.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 2.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, 2x travel, and points on rent up to 100,000 points/yr (requires at least 5 transactions per statement period)."
+    },
+    {
+      "id": "citi-strata-premier",
+      "name": "Citi Strata Premier",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "pointsProgram": "Citi ThankYou Points",
+      "centsPerPoint": 1.5,
+      "annualFee": 95,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 3.0,
+        "Groceries": 3.0,
+        "Gas": 3.0,
+        "Flights": 3.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, supermarkets, gas stations, air travel & hotels (higher earn on select bookings via Citi Travel)."
+    },
+    {
+      "id": "citi-custom-cash",
+      "name": "Citi Custom Cash",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "pointsProgram": "Citi ThankYou Points",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 5.0,
+        "Hotel": 1.0,
+        "Groceries": 5.0,
+        "Gas": 5.0,
+        "Flights": 1.0,
+        "Transit": 5.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "5% on your top eligible spend category each billing cycle up to $500/month (then 1%); $0 annual fee."
+    },
+    {
+      "id": "citi-double-cash",
+      "name": "Citi Double Cash",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "pointsProgram": "Citi ThankYou Points",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [],
+      "highlightNote": "2% total (1% when you buy + 1% as you pay) with $0 annual fee."
+    }
+  ]
+}
