@@ -1,0 +1,589 @@
+{
+  "version": "2026.12.09-expanded",
+  "updatedAt": "2026-12-09",
+  "cards": [
+    {
+      "id": "chase-sapphire-preferred",
+      "name": "Chase Sapphire Preferred",
+      "issuer": "Chase",
+      "network": "Visa",
+      "pointsProgram": "Chase Ultimate Rewards",
+      "centsPerPoint": 1.8,
+      "annualFee": 95,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 2.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 3.0,
+        "Other": 1.0
+      },
+      "brandRules": [
+        {
+          "brand": "Marriott",
+          "multiplier": 2.0,
+          "note": "2x on hotel stays; points transfer to partners such as Hyatt, United, and Marriott."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 2.0,
+          "note": "2x on hotel stays; flexible Ultimate Rewards points."
+        }
+      ],
+      "highlightNote": "3x dining & online grocery, 2x travel/hotels, flexible Ultimate Rewards points."
+    },
+    {
+      "id": "chase-sapphire-reserve",
+      "name": "Chase Sapphire Reserve",
+      "issuer": "Chase",
+      "network": "Visa",
+      "pointsProgram": "Chase Ultimate Rewards",
+      "centsPerPoint": 1.8,
+      "annualFee": 550,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 3.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 3.0,
+        "Transit": 3.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [
+        {
+          "brand": "Marriott",
+          "multiplier": 3.0,
+          "note": "3x on eligible travel/hotel spend."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 3.0,
+          "note": "3x on eligible travel/hotel spend."
+        }
+      ],
+      "highlightNote": "3x dining & travel, flexible Ultimate Rewards points."
+    },
+    {
+      "id": "chase-freedom-unlimited",
+      "name": "Chase Freedom Unlimited",
+      "issuer": "Chase",
+      "network": "Visa",
+      "pointsProgram": "Chase Ultimate Rewards",
+      "centsPerPoint": 1.5,
+      "annualFee": 0,
+      "baseMultiplier": 1.5,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 1.5,
+        "Groceries": 1.5,
+        "Gas": 1.5,
+        "Flights": 1.5,
+        "Transit": 1.5,
+        "Online Shopping": 1.5,
+        "Other": 1.5
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, 1.5x baseline everywhere else; pools points with Sapphire cards."
+    },
+    {
+      "id": "chase-freedom-flex",
+      "name": "Chase Freedom Flex",
+      "issuer": "Chase",
+      "network": "Mastercard",
+      "pointsProgram": "Chase Ultimate Rewards",
+      "centsPerPoint": 1.5,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 1.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 1.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining plus rotating quarterly bonus categories up to quarterly cap."
+    },
+    {
+      "id": "marriott-bonvoy-boundless",
+      "name": "Marriott Bonvoy Boundless",
+      "issuer": "Chase",
+      "network": "Visa",
+      "pointsProgram": "Marriott Bonvoy",
+      "centsPerPoint": 0.8,
+      "annualFee": 95,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 3.0,
+        "Gas": 3.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [
+        {
+          "brand": "Marriott",
+          "multiplier": 6.0,
+          "note": "6x only at participating Marriott properties; non-Marriott hotels earn standard rate."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 2.0,
+          "note": "Not a Marriott property: earns 2x standard rate instead of the 6x Marriott bonus."
+        }
+      ],
+      "highlightNote": "6x at Marriott properties; 3x on groceries, gas & dining (up to cap)."
+    },
+    {
+      "id": "world-of-hyatt-credit-card",
+      "name": "The World of Hyatt Credit Card",
+      "issuer": "Chase",
+      "network": "Visa",
+      "pointsProgram": "World of Hyatt",
+      "centsPerPoint": 1.7,
+      "annualFee": 95,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 1.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [
+        {
+          "brand": "Marriott",
+          "multiplier": 1.0,
+          "note": "Non-Hyatt hotel: earns 1x base rate."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 1.0,
+          "note": "Non-Hyatt hotel: earns 1x base rate."
+        }
+      ],
+      "highlightNote": "Higher points at Hyatt properties; 2x dining, flights & local transit."
+    },
+    {
+      "id": "united-explorer-card",
+      "name": "United Explorer Card",
+      "issuer": "Chase",
+      "network": "Visa",
+      "pointsProgram": "United MileagePlus",
+      "centsPerPoint": 1.2,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 2.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "2x on United purchases, dining & hotel stays."
+    },
+    {
+      "id": "amex-gold",
+      "name": "American Express Gold",
+      "issuer": "American Express",
+      "network": "Amex",
+      "pointsProgram": "Amex Membership Rewards",
+      "centsPerPoint": 1.8,
+      "annualFee": 325,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 4.0,
+        "Hotel": 1.0,
+        "Groceries": 4.0,
+        "Gas": 1.0,
+        "Flights": 3.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [
+        {
+          "brand": "Marriott",
+          "multiplier": 1.0,
+          "note": "1x base rate on hotel stays."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 1.0,
+          "note": "1x base rate on hotel stays."
+        }
+      ],
+      "highlightNote": "4x dining & U.S. supermarkets (up to annual cap), 3x flights booked direct/Amex Travel."
+    },
+    {
+      "id": "amex-platinum",
+      "name": "The Platinum Card from American Express",
+      "issuer": "American Express",
+      "network": "Amex",
+      "pointsProgram": "Amex Membership Rewards",
+      "centsPerPoint": 1.8,
+      "annualFee": 695,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 1.0,
+        "Hotel": 1.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 5.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "5x on flights booked directly with airlines or Amex Travel (up to annual cap); 5x prepaid hotels via Amex Travel."
+    },
+    {
+      "id": "amex-blue-cash-preferred",
+      "name": "Blue Cash Preferred Card",
+      "issuer": "American Express",
+      "network": "Amex",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 95,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 1.0,
+        "Hotel": 1.0,
+        "Groceries": 6.0,
+        "Gas": 3.0,
+        "Flights": 1.0,
+        "Transit": 3.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "6% U.S. supermarkets (up to $6k/yr), 6% select streaming, 3% transit & gas."
+    },
+    {
+      "id": "amex-blue-cash-everyday",
+      "name": "Blue Cash Everyday Card",
+      "issuer": "American Express",
+      "network": "Amex",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 1.0,
+        "Hotel": 1.0,
+        "Groceries": 3.0,
+        "Gas": 3.0,
+        "Flights": 1.0,
+        "Transit": 1.0,
+        "Online Shopping": 3.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "No annual fee; 3% U.S. supermarkets, U.S. gas stations & U.S. online retail (up to cap)."
+    },
+    {
+      "id": "hilton-honors-amex-surpass",
+      "name": "Hilton Honors American Express Surpass",
+      "issuer": "American Express",
+      "network": "Amex",
+      "pointsProgram": "Hilton Honors",
+      "centsPerPoint": 0.5,
+      "annualFee": 150,
+      "baseMultiplier": 3.0,
+      "categoryMultipliers": {
+        "Dining": 4.0,
+        "Hotel": 3.0,
+        "Groceries": 4.0,
+        "Gas": 4.0,
+        "Flights": 3.0,
+        "Transit": 3.0,
+        "Online Shopping": 3.0,
+        "Other": 3.0
+      },
+      "brandRules": [
+        {
+          "brand": "Hilton",
+          "multiplier": 12.0,
+          "note": "12x only at Hilton portfolio hotels/resorts; non-Hilton stays earn standard rate."
+        },
+        {
+          "brand": "Marriott",
+          "multiplier": 3.0,
+          "note": "Non-Hilton hotel: earns 3x standard rate instead of the 12x Hilton bonus."
+        }
+      ],
+      "highlightNote": "12x at Hilton properties; 4x dining, groceries & gas."
+    },
+    {
+      "id": "delta-skymiles-gold-amex",
+      "name": "Delta SkyMiles Gold American Express",
+      "issuer": "American Express",
+      "network": "Amex",
+      "pointsProgram": "Delta SkyMiles",
+      "centsPerPoint": 1.2,
+      "annualFee": 150,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 1.0,
+        "Groceries": 2.0,
+        "Gas": 1.0,
+        "Flights": 2.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "2x on Delta purchases, dining & U.S. supermarkets; first checked bag free on Delta flights."
+    },
+    {
+      "id": "capital-one-venture-x",
+      "name": "Capital One Venture X",
+      "issuer": "Capital One",
+      "network": "Visa",
+      "pointsProgram": "Capital One Miles",
+      "centsPerPoint": 1.5,
+      "annualFee": 395,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [
+        {
+          "brand": "Marriott",
+          "multiplier": 2.0,
+          "note": "2x direct; higher rates when booked through Capital One Travel."
+        },
+        {
+          "brand": "Hilton",
+          "multiplier": 2.0,
+          "note": "2x direct; higher rates when booked through Capital One Travel."
+        }
+      ],
+      "highlightNote": "Flat 2x everywhere; higher rates when booked via Capital One Travel."
+    },
+    {
+      "id": "capital-one-venture",
+      "name": "Capital One Venture Rewards",
+      "issuer": "Capital One",
+      "network": "Visa",
+      "pointsProgram": "Capital One Miles",
+      "centsPerPoint": 1.5,
+      "annualFee": 95,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 2x miles on every purchase; transfer to airline/hotel partners."
+    },
+    {
+      "id": "capital-one-savor",
+      "name": "Capital One Savor",
+      "issuer": "Capital One",
+      "network": "Mastercard",
+      "pointsProgram": "Cash Back / Miles",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 1.0,
+        "Groceries": 3.0,
+        "Gas": 1.0,
+        "Flights": 1.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, grocery, entertainment & popular streaming with no annual fee."
+    },
+    {
+      "id": "bofa-customized-cash",
+      "name": "Bank of America Customized Cash Rewards",
+      "issuer": "Bank of America",
+      "network": "Visa",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 1.0,
+        "Groceries": 2.0,
+        "Gas": 3.0,
+        "Flights": 1.0,
+        "Transit": 1.0,
+        "Online Shopping": 3.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3% in a chosen category (e.g., Gas, Dining, Online Shopping) up to quarterly cap; 2% grocery/wholesale."
+    },
+    {
+      "id": "bofa-unlimited-cash",
+      "name": "Bank of America Unlimited Cash Rewards",
+      "issuer": "Bank of America",
+      "network": "Visa",
+      "pointsProgram": "Cash Back",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 1.5,
+      "categoryMultipliers": {
+        "Dining": 1.5,
+        "Hotel": 1.5,
+        "Groceries": 1.5,
+        "Gas": 1.5,
+        "Flights": 1.5,
+        "Transit": 1.5,
+        "Online Shopping": 1.5,
+        "Other": 1.5
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 1.5% cash back on all purchases with no annual fee."
+    },
+    {
+      "id": "wells-fargo-autograph",
+      "name": "Wells Fargo Autograph",
+      "issuer": "Wells Fargo",
+      "network": "Visa",
+      "pointsProgram": "Wells Fargo Rewards",
+      "centsPerPoint": 1.2,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 3.0,
+        "Groceries": 1.0,
+        "Gas": 3.0,
+        "Flights": 3.0,
+        "Transit": 3.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, travel/hotels, gas & transit with no annual fee."
+    },
+    {
+      "id": "wells-fargo-active-cash",
+      "name": "Wells Fargo Active Cash",
+      "issuer": "Wells Fargo",
+      "network": "Visa",
+      "pointsProgram": "Cash Rewards",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [],
+      "highlightNote": "Unlimited 2% cash rewards on purchases with no annual fee."
+    },
+    {
+      "id": "bilt-mastercard",
+      "name": "Bilt Mastercard",
+      "issuer": "Wells Fargo / Bilt",
+      "network": "Mastercard",
+      "pointsProgram": "Bilt Rewards",
+      "centsPerPoint": 1.8,
+      "annualFee": 0,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 2.0,
+        "Groceries": 1.0,
+        "Gas": 1.0,
+        "Flights": 2.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, 2x travel, and rent rewards (subject to monthly transaction rules)."
+    },
+    {
+      "id": "citi-strata-premier",
+      "name": "Citi Strata Premier",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "pointsProgram": "Citi ThankYou Points",
+      "centsPerPoint": 1.5,
+      "annualFee": 95,
+      "baseMultiplier": 1.0,
+      "categoryMultipliers": {
+        "Dining": 3.0,
+        "Hotel": 3.0,
+        "Groceries": 3.0,
+        "Gas": 3.0,
+        "Flights": 3.0,
+        "Transit": 1.0,
+        "Online Shopping": 1.0,
+        "Other": 1.0
+      },
+      "brandRules": [],
+      "highlightNote": "3x dining, groceries, gas, air travel & hotels."
+    },
+    {
+      "id": "citi-double-cash",
+      "name": "Citi Double Cash",
+      "issuer": "Citi",
+      "network": "Mastercard",
+      "pointsProgram": "Citi ThankYou Points",
+      "centsPerPoint": 1.0,
+      "annualFee": 0,
+      "baseMultiplier": 2.0,
+      "categoryMultipliers": {
+        "Dining": 2.0,
+        "Hotel": 2.0,
+        "Groceries": 2.0,
+        "Gas": 2.0,
+        "Flights": 2.0,
+        "Transit": 2.0,
+        "Online Shopping": 2.0,
+        "Other": 2.0
+      },
+      "brandRules": [],
+      "highlightNote": "2% total (1% when you buy + 1% as you pay) with no annual fee."
+    }
+  ]
+}
